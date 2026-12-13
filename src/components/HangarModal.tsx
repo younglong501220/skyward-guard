@@ -72,10 +72,10 @@ export const HangarModal: React.FC<HangarModalProps> = ({
         {/* Title branding */}
         <div className="text-center my-4">
           <h1 className="text-2xl sm:text-3xl font-black tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-white via-cyan-300 to-sky-500">
-            SKY FORCE
+            SKYWARD GUARD
           </h1>
           <p className="text-[11px] sm:text-xs font-mono tracking-widest text-slate-400 mt-0.5">
-            RELOADED // 傲氣雄鷹：重裝上陣
+            RELOADED // 蒼穹守衛：重裝上陣
           </p>
         </div>
 

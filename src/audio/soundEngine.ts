@@ -1,5 +1,5 @@
 /**
- * Synthesized Web Audio Engine for Sky Force Reloaded
+ * Synthesized Web Audio Engine for Skyward Guard Reloaded
  * Self-contained without external audio files.
  */
 class SoundEngine {
